@@ -1,0 +1,161 @@
+{
+  "winner": "Random Forest",
+  "task_type": "binary",
+  "features": [
+    "road_type",
+    "weather",
+    "traffic_signal",
+    "traffic_density",
+    "lanes",
+    "visibility",
+    "temperature",
+    "hour",
+    "is_peak_hour"
+  ],
+  "meta_cols": [
+    "latitude",
+    "longitude",
+    "city",
+    "state"
+  ],
+  "classes": [
+    "Slight",
+    "Fatal"
+  ],
+  "train_rows": 15000,
+  "test_rows": 5000,
+  "categories": {
+    "road_type": [
+      "highway",
+      "rural",
+      "urban"
+    ],
+    "weather": [
+      "clear",
+      "fog",
+      "rain"
+    ],
+    "traffic_signal": [
+      "0",
+      "1"
+    ],
+    "traffic_density": [
+      "high",
+      "low",
+      "medium"
+    ]
+  },
+  "numeric_bounds": {
+    "lanes": {
+      "min": 1.0,
+      "median": 4.0,
+      "max": 6.0
+    },
+    "visibility": {
+      "min": NaN,
+      "median": NaN,
+      "max": NaN
+    },
+    "temperature": {
+      "min": 15.0,
+      "median": 28.0,
+      "max": 40.0
+    },
+    "hour": {
+      "min": 0.0,
+      "median": 12.0,
+      "max": 23.0
+    },
+    "is_peak_hour": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    }
+  },
+  "models": {
+    "Random Forest": {
+      "name": "Random Forest",
+      "accuracy": 0.5058,
+      "macro_f1": 0.5015,
+      "confusion_matrix": [
+        [
+          1496,
+          1260
+        ],
+        [
+          1211,
+          1033
+        ]
+      ],
+      "report": {
+        "Slight": {
+          "precision": 0.5526413003324714,
+          "recall": 0.5428156748911466,
+          "f1-score": 0.5476844224784917,
+          "support": 2756.0
+        },
+        "Fatal": {
+          "precision": 0.4505015263846489,
+          "recall": 0.4603386809269162,
+          "f1-score": 0.45536698258761293,
+          "support": 2244.0
+        },
+        "accuracy": 0.5058,
+        "macro avg": {
+          "precision": 0.5015714133585601,
+          "recall": 0.5015771779090314,
+          "f1-score": 0.5015257025330523,
+          "support": 5000.0
+        },
+        "weighted avg": {
+          "precision": 0.5068009697846887,
+          "recall": 0.5058,
+          "f1-score": 0.5062523554554653,
+          "support": 5000.0
+        }
+      }
+    },
+    "XGBoost": {
+      "name": "XGBoost",
+      "accuracy": 0.5038,
+      "macro_f1": 0.5014,
+      "confusion_matrix": [
+        [
+          1434,
+          1322
+        ],
+        [
+          1159,
+          1085
+        ]
+      ],
+      "report": {
+        "Slight": {
+          "precision": 0.5530273814114924,
+          "recall": 0.5203193033381712,
+          "f1-score": 0.5361749859786876,
+          "support": 2756.0
+        },
+        "Fatal": {
+          "precision": 0.4507685916078106,
+          "recall": 0.48351158645276293,
+          "f1-score": 0.4665663298215438,
+          "support": 2244.0
+        },
+        "accuracy": 0.5038,
+        "macro avg": {
+          "precision": 0.5018979865096516,
+          "recall": 0.501915444895467,
+          "f1-score": 0.5013706579001157,
+          "support": 5000.0
+        },
+        "weighted avg": {
+          "precision": 0.5071336365475999,
+          "recall": 0.5038,
+          "f1-score": 0.5049346210953615,
+          "support": 5000.0
+        }
+      }
+    }
+  }
+}
