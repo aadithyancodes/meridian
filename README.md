@@ -17,14 +17,14 @@ Final-year BCA project for *Road Accident Severity Prediction and Analysis*. Com
 
 ```text
 meridian/
-├── data/                    # Kaggle CSV (not tracked in Git)
-├── models/                  # Trained joblib model & metrics.json
+├── data/                    # Kaggle CSV & cleaned_crashes.csv (untracked)
+├── models/                  # severity_model.joblib & metrics.json
 ├── templates/
-│   └── index.html           # Leaflet.js & Chart.js dashboard
-├── 1_train_severity.py      # Preprocessing, training & evaluation
-├── 2_hotspots_xai.py        # Haversine DBSCAN, SHAP & OSM enrichment
-├── 3_live_forecaster.py     # Live Open-Meteo scoring & alert dispatch
-└── 4_app.py                 # Flask REST API
+│   └── index.html           # Leaflet.js & Chart.js console
+├── train_severity.py        # Step 1: Preprocessing, training & evaluation
+├── hotspots_xai.py          # Step 2: Haversine DBSCAN, SHAP & OSM enrichment
+├── live_forecaster.py       # Step 3: Live Open-Meteo scoring & alert dispatch
+└── app.py                   # Step 4: Flask REST API
 ```
 
 ## Stack
