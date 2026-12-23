@@ -1,0 +1,17 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets & local runtime files
+.env
+*.db
+data/*.csv
+
+# Large serialized model binaries (keep metrics.json)
+models/*.joblib
+
+# Editor & OS artifacts
+.vscode/
+.DS_Store
+*.swp
