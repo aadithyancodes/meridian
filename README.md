@@ -2,7 +2,7 @@
 
 **Multi-City Explainable Risk Intelligence & Dispatch for Indian Accident Networks**
 
-Final-year BCA (Honours) project for *Road Accident Severity Prediction and Analysis*. Combines leakage-free severity classification, spatial hotspot clustering, explainable AI, live weather forecasting, and threshold-triggered patrol alerts.
+Final-year BCA project for *Road Accident Severity Prediction and Analysis*. Combines leakage-free severity classification, spatial hotspot clustering, explainable AI, live weather forecasting, and threshold-triggered patrol alerts.
 
 > **Status:** Early development (proposal finalized; dataset audit and pipeline setup in progress).
 
